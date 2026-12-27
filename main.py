@@ -31,3 +31,5 @@ if __name__ == "__main__":
     raise SystemExit(main())
 
 # Harbor calm sizing: tiny slices, gamma-10 aware.
+
+# Harbor calm forecast: receipt only in sandbox.
